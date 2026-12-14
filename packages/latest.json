@@ -1,11 +1,32 @@
 {
   "name": "PicPress 轻压",
-  "version": "",
-  "edition_number": 0,
+  "version": "2.0.1",
+  "edition_number": 201,
   "repository": "obaby/picpress",
-  "tag": "",
-  "release_url": "",
-  "updated": "",
-  "notes": "",
-  "packages": []
+  "tag": "v2.0.1",
+  "release_url": "https://github.com/obaby/picpress/releases/tag/v2.0.1",
+  "updated": "2026-12-14T14:34:52+00:00",
+  "notes": "- 添加多语言支持\n- 修复了一些已知问题",
+  "packages": [
+    {
+      "platform": "windows",
+      "arch": "x64",
+      "kind": "installer",
+      "version": "2.0.1",
+      "file": "PicPress_2.0.1_x64-setup.exe",
+      "size": 7162286,
+      "sha256": "9fc1c92abd743f0d8ec9b9021107ce465c66e2def8c69da2c62594128a5a654c",
+      "url": "https://github.com/obaby/picpress/releases/download/v2.0.1/PicPress_2.0.1_x64-setup.exe"
+    },
+    {
+      "platform": "windows",
+      "arch": "x64",
+      "kind": "portable",
+      "version": "2.0.1",
+      "file": "PicPress_2.0.1_x64-portable.exe",
+      "size": 24390144,
+      "sha256": "f9f2b547239985784479aa2bf5350011daa653621eb4d304c8cf533375bd0964",
+      "url": "https://github.com/obaby/picpress/releases/download/v2.0.1/PicPress_2.0.1_x64-portable.exe"
+    }
+  ]
 }
