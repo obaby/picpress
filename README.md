@@ -30,6 +30,20 @@ PicPress 轻压是跨平台图片压缩工具，英文名 PicPress。图片只�
 | Windows | 文件名以 `-setup.exe` 结尾 | `-portable.exe`，免安装直接运行 | `picpress-cli-…-windows-….exe` |
 | Linux | `.deb` | `.AppImage`，加可执行权限后运行 | `picpress-cli-…-linux-…`，`chmod +x` 后运行 |
 
+当前登记的最新版本是 2.0.1。
+
+## 更新说明
+
+以下说明对应 2.0.1。
+
+- 添加多语言支持
+- 修复了一些已知问题
+
 ## 当前文件
 
-还没有发布文件。
+| 类型 | 架构 | 版本 | 大小 | 下载 |
+| --- | --- | --- | --- | --- |
+| 安装包 | x64 | 2.0.1 | 6.8 MB | [PicPress_2.0.1_x64-setup.exe](https://github.com/obaby/picpress/releases/download/v2.0.1/PicPress_2.0.1_x64-setup.exe) |
+| 绿色版 | x64 | 2.0.1 | 23.3 MB | [PicPress_2.0.1_x64-portable.exe](https://github.com/obaby/picpress/releases/download/v2.0.1/PicPress_2.0.1_x64-portable.exe) |
+
+校验值在 [latest.json](packages/latest.json) 的 `sha256` 字段。
