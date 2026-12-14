@@ -1,0 +1,35 @@
+# PicPress 轻压
+
+PicPress 轻压是跨平台图片压缩工具，英文名 PicPress。图片只在本机处理：压缩、转格式和加水印都不需要联网，也不上传图片。
+
+拖入图片或整个文件夹，可以按质量或目标体积批量压缩；支持 JPG、PNG、WebP、AVIF、TIFF 之间的格式转换、尺寸调整、命名模板和重名策略。还支持文字与图片水印，包括多行文字、九宫格位置和斜向平铺。
+
+支持 Windows、macOS 和 Linux。界面可以跟随系统语言，也可以选简体中文或 English。另有不打开窗口的命令行版 `picpress-cli`，压缩规则与桌面版一致，适合写进脚本批量处理。
+
+- 官网：<https://picpress.cn>
+- 使用说明：<https://picpress.cn/guide.html>
+- 常见问题：<https://picpress.cn/faq.html>
+- 命令行说明：<https://picpress.cn/guide.html#cli>
+- 作者：obaby · <https://zhongxiaojie.cn>
+
+## 相关工具：图览（PicView）
+
+需要在本地管理和查看照片时，可以用同作者的 [图览（PicView）](https://photoview.cn)。它是跨平台桌面看图工具，可以缩放、平移、裁剪旋转和打分；照片留在本机，查看不需要联网。
+
+- 官网：<https://photoview.cn>
+
+## 这个仓库里有什么
+
+这个仓库只保存发版文件，源代码不在这里。
+
+安装包、绿色版和命令行版在 [Releases](https://github.com/obaby/picpress/releases)。各系统的下载地址写在 [packages](packages/README.md)。
+
+| 系统 | 安装包 | 绿色版 | 命令行版 |
+| --- | --- | --- | --- |
+| macOS | `.dmg`，打开后把 PicPress 拖到“应用程序” | `.zip`，解压后打开 PicPress.app | `picpress-cli-…-macos-…`，`chmod +x` 后运行 |
+| Windows | 文件名以 `-setup.exe` 结尾 | `-portable.exe`，免安装直接运行 | `picpress-cli-…-windows-….exe` |
+| Linux | `.deb` | `.AppImage`，加可执行权限后运行 | `picpress-cli-…-linux-…`，`chmod +x` 后运行 |
+
+## 当前文件
+
+还没有发布文件。
