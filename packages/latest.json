@@ -5,7 +5,7 @@
   "repository": "obaby/picpress",
   "tag": "v2.0.1",
   "release_url": "https://github.com/obaby/picpress/releases/tag/v2.0.1",
-  "updated": "2026-12-14T14:34:52+00:00",
+  "updated": "2026-12-14T14:40:36+00:00",
   "notes": "- 添加多语言支持\n- 修复了一些已知问题",
   "packages": [
     {
@@ -27,6 +27,26 @@
       "size": 24390144,
       "sha256": "f9f2b547239985784479aa2bf5350011daa653621eb4d304c8cf533375bd0964",
       "url": "https://github.com/obaby/picpress/releases/download/v2.0.1/PicPress_2.0.1_x64-portable.exe"
+    },
+    {
+      "platform": "linux",
+      "arch": "x64",
+      "kind": "installer",
+      "version": "2.0.1",
+      "file": "PicPress_2.0.1_amd64.deb",
+      "size": 11509956,
+      "sha256": "b8c13a6f352bf16a2e5c03773f61cc59a2b522f2cf1a3a6f28933463f338aa65",
+      "url": "https://github.com/obaby/picpress/releases/download/v2.0.1/PicPress_2.0.1_amd64.deb"
+    },
+    {
+      "platform": "linux",
+      "arch": "x64",
+      "kind": "portable",
+      "version": "2.0.1",
+      "file": "PicPress_2.0.1_amd64.AppImage",
+      "size": 91298296,
+      "sha256": "c628d74b6dbd1bb40f6798d7d4accdaa8712c8f359e24128d58fe31d4deded5d",
+      "url": "https://github.com/obaby/picpress/releases/download/v2.0.1/PicPress_2.0.1_amd64.AppImage"
     }
   ]
 }
