@@ -5,9 +5,29 @@
   "repository": "obaby/picpress",
   "tag": "v2.0.1",
   "release_url": "https://github.com/obaby/picpress/releases/tag/v2.0.1",
-  "updated": "2026-12-14T14:40:36+00:00",
+  "updated": "2026-12-15T00:27:36+00:00",
   "notes": "- 添加多语言支持\n- 修复了一些已知问题",
   "packages": [
+    {
+      "platform": "macos",
+      "arch": "arm64",
+      "kind": "installer",
+      "version": "2.0.1",
+      "file": "PicPress_2.0.1_aarch64.dmg",
+      "size": 9068544,
+      "sha256": "fbdec7d8b6d1652f8ad50357d5ad3bd0a514acd31503b32ac18cb775c925ba7f",
+      "url": "https://github.com/obaby/picpress/releases/download/v2.0.1/PicPress_2.0.1_aarch64.dmg"
+    },
+    {
+      "platform": "macos",
+      "arch": "arm64",
+      "kind": "portable",
+      "version": "2.0.1",
+      "file": "PicPress-2.0.1-arm64.zip",
+      "size": 9004051,
+      "sha256": "3dd56f4ef3e8b92603c7e0f8760e505594b50138af0fcea634420533c094c3fb",
+      "url": "https://github.com/obaby/picpress/releases/download/v2.0.1/PicPress-2.0.1-arm64.zip"
+    },
     {
       "platform": "windows",
       "arch": "x64",
