@@ -1,32 +1,32 @@
 {
   "name": "PicPress 轻压",
-  "version": "2.0.1",
-  "edition_number": 201,
+  "version": "2.0.2",
+  "edition_number": 202,
   "repository": "obaby/picpress",
-  "tag": "v2.0.1",
-  "release_url": "https://github.com/obaby/picpress/releases/tag/v2.0.1",
-  "updated": "2026-12-15T00:27:36+00:00",
-  "notes": "- 添加多语言支持\n- 修复了一些已知问题",
+  "tag": "v2.0.2",
+  "release_url": "https://github.com/obaby/picpress/releases/tag/v2.0.2",
+  "updated": "2026-12-17T01:58:42+00:00",
+  "notes": "- 检查更新弹窗新增「忽略此版本」：忽略后自动检查不再提示这个版本，仍可手动检查更新",
   "packages": [
     {
       "platform": "macos",
       "arch": "arm64",
       "kind": "installer",
-      "version": "2.0.1",
-      "file": "PicPress_2.0.1_aarch64.dmg",
-      "size": 9068544,
-      "sha256": "fbdec7d8b6d1652f8ad50357d5ad3bd0a514acd31503b32ac18cb775c925ba7f",
-      "url": "https://github.com/obaby/picpress/releases/download/v2.0.1/PicPress_2.0.1_aarch64.dmg"
+      "version": "2.0.2",
+      "file": "PicPress_2.0.2_aarch64.dmg",
+      "size": 9091072,
+      "sha256": "fe37665fd6749614a776e3a654ef3ea8ab99931882040eceb0310d01556c3aaf",
+      "url": "https://github.com/obaby/picpress/releases/download/v2.0.2/PicPress_2.0.2_aarch64.dmg"
     },
     {
       "platform": "macos",
       "arch": "arm64",
       "kind": "portable",
-      "version": "2.0.1",
-      "file": "PicPress-2.0.1-arm64.zip",
-      "size": 9004051,
-      "sha256": "3dd56f4ef3e8b92603c7e0f8760e505594b50138af0fcea634420533c094c3fb",
-      "url": "https://github.com/obaby/picpress/releases/download/v2.0.1/PicPress-2.0.1-arm64.zip"
+      "version": "2.0.2",
+      "file": "PicPress-2.0.2-arm64.zip",
+      "size": 9029097,
+      "sha256": "fb2e85f1b7ab5a043846a8399c9bbbf4687581a5c41ec4c51ea2200dc6f1e804",
+      "url": "https://github.com/obaby/picpress/releases/download/v2.0.2/PicPress-2.0.2-arm64.zip"
     },
     {
       "platform": "windows",
