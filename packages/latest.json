@@ -5,7 +5,7 @@
   "repository": "obaby/picpress",
   "tag": "v2.0.2",
   "release_url": "https://github.com/obaby/picpress/releases/tag/v2.0.2",
-  "updated": "2026-12-17T01:58:42+00:00",
+  "updated": "2026-12-17T02:19:54+00:00",
   "notes": "- 检查更新弹窗新增「忽略此版本」：忽略后自动检查不再提示这个版本，仍可手动检查更新",
   "packages": [
     {
@@ -32,21 +32,21 @@
       "platform": "windows",
       "arch": "x64",
       "kind": "installer",
-      "version": "2.0.1",
-      "file": "PicPress_2.0.1_x64-setup.exe",
-      "size": 7162286,
-      "sha256": "9fc1c92abd743f0d8ec9b9021107ce465c66e2def8c69da2c62594128a5a654c",
-      "url": "https://github.com/obaby/picpress/releases/download/v2.0.1/PicPress_2.0.1_x64-setup.exe"
+      "version": "2.0.2",
+      "file": "PicPress_2.0.2_x64-setup.exe",
+      "size": 7192925,
+      "sha256": "21663be3546414e0ea31cedc82f6fd52c503f53e4e020afc726766ddc73a5d4c",
+      "url": "https://github.com/obaby/picpress/releases/download/v2.0.2/PicPress_2.0.2_x64-setup.exe"
     },
     {
       "platform": "windows",
       "arch": "x64",
       "kind": "portable",
-      "version": "2.0.1",
-      "file": "PicPress_2.0.1_x64-portable.exe",
-      "size": 24390144,
-      "sha256": "f9f2b547239985784479aa2bf5350011daa653621eb4d304c8cf533375bd0964",
-      "url": "https://github.com/obaby/picpress/releases/download/v2.0.1/PicPress_2.0.1_x64-portable.exe"
+      "version": "2.0.2",
+      "file": "PicPress_2.0.2_x64-portable.exe",
+      "size": 24526336,
+      "sha256": "ff7d5d41f180f353963d57543e3b9a3e7074394c548c638d92c5c55d06438ee9",
+      "url": "https://github.com/obaby/picpress/releases/download/v2.0.2/PicPress_2.0.2_x64-portable.exe"
     },
     {
       "platform": "linux",
