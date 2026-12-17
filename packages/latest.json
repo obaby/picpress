@@ -5,7 +5,7 @@
   "repository": "obaby/picpress",
   "tag": "v2.0.2",
   "release_url": "https://github.com/obaby/picpress/releases/tag/v2.0.2",
-  "updated": "2026-12-17T02:19:54+00:00",
+  "updated": "2026-12-17T02:21:31+00:00",
   "notes": "- 检查更新弹窗新增「忽略此版本」：忽略后自动检查不再提示这个版本，仍可手动检查更新",
   "packages": [
     {
@@ -52,21 +52,21 @@
       "platform": "linux",
       "arch": "x64",
       "kind": "installer",
-      "version": "2.0.1",
-      "file": "PicPress_2.0.1_amd64.deb",
-      "size": 11509956,
-      "sha256": "b8c13a6f352bf16a2e5c03773f61cc59a2b522f2cf1a3a6f28933463f338aa65",
-      "url": "https://github.com/obaby/picpress/releases/download/v2.0.1/PicPress_2.0.1_amd64.deb"
+      "version": "2.0.2",
+      "file": "PicPress_2.0.2_amd64.deb",
+      "size": 11559108,
+      "sha256": "bbdc455dd65d81a0d7fd1bb2f2caff3e2c132e7ff49e0379c8068ed92156af91",
+      "url": "https://github.com/obaby/picpress/releases/download/v2.0.2/PicPress_2.0.2_amd64.deb"
     },
     {
       "platform": "linux",
       "arch": "x64",
       "kind": "portable",
-      "version": "2.0.1",
-      "file": "PicPress_2.0.1_amd64.AppImage",
-      "size": 91298296,
-      "sha256": "c628d74b6dbd1bb40f6798d7d4accdaa8712c8f359e24128d58fe31d4deded5d",
-      "url": "https://github.com/obaby/picpress/releases/download/v2.0.1/PicPress_2.0.1_amd64.AppImage"
+      "version": "2.0.2",
+      "file": "PicPress_2.0.2_amd64.AppImage",
+      "size": 91363832,
+      "sha256": "13c8880bed965c812deff246e0f457c6baf38ede8d13d9e76478fb24d2697db0",
+      "url": "https://github.com/obaby/picpress/releases/download/v2.0.2/PicPress_2.0.2_amd64.AppImage"
     }
   ]
 }
