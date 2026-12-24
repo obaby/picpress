@@ -1,32 +1,32 @@
 {
   "name": "PicPress 轻压",
-  "version": "2.0.2",
-  "edition_number": 202,
+  "version": "2.0.3",
+  "edition_number": 203,
   "repository": "obaby/picpress",
-  "tag": "v2.0.2",
-  "release_url": "https://github.com/obaby/picpress/releases/tag/v2.0.2",
-  "updated": "2026-12-17T02:21:31+00:00",
-  "notes": "- 检查更新弹窗新增「忽略此版本」：忽略后自动检查不再提示这个版本，仍可手动检查更新",
+  "tag": "v2.0.3",
+  "release_url": "https://github.com/obaby/picpress/releases/tag/v2.0.3",
+  "updated": "2026-12-24T03:05:30+00:00",
+  "notes": "- 文件列表支持拖动表头分割线调整「文件」「尺寸」「原始」「压缩后」「节省」「状态」列宽，比例会记住\n- 设置里可以重置文件列表视图，恢复默认列宽比例和大小",
   "packages": [
     {
       "platform": "macos",
       "arch": "arm64",
       "kind": "installer",
-      "version": "2.0.2",
-      "file": "PicPress_2.0.2_aarch64.dmg",
-      "size": 9091072,
-      "sha256": "fe37665fd6749614a776e3a654ef3ea8ab99931882040eceb0310d01556c3aaf",
-      "url": "https://github.com/obaby/picpress/releases/download/v2.0.2/PicPress_2.0.2_aarch64.dmg"
+      "version": "2.0.3",
+      "file": "PicPress_2.0.3_aarch64.dmg",
+      "size": 9092096,
+      "sha256": "5a208de4b830f4980a4495cf22aa802d1f62735b5408b47871421f8f1715be55",
+      "url": "https://github.com/obaby/picpress/releases/download/v2.0.3/PicPress_2.0.3_aarch64.dmg"
     },
     {
       "platform": "macos",
       "arch": "arm64",
       "kind": "portable",
-      "version": "2.0.2",
-      "file": "PicPress-2.0.2-arm64.zip",
-      "size": 9029097,
-      "sha256": "fb2e85f1b7ab5a043846a8399c9bbbf4687581a5c41ec4c51ea2200dc6f1e804",
-      "url": "https://github.com/obaby/picpress/releases/download/v2.0.2/PicPress-2.0.2-arm64.zip"
+      "version": "2.0.3",
+      "file": "PicPress-2.0.3-arm64.zip",
+      "size": 9030089,
+      "sha256": "1ab1437b565938786c5dfa787ea61fdb79d964e301b5928d36087fdf9558fd7d",
+      "url": "https://github.com/obaby/picpress/releases/download/v2.0.3/PicPress-2.0.3-arm64.zip"
     },
     {
       "platform": "windows",
