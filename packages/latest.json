@@ -5,7 +5,7 @@
   "repository": "obaby/picpress",
   "tag": "v2.0.3",
   "release_url": "https://github.com/obaby/picpress/releases/tag/v2.0.3",
-  "updated": "2026-12-24T03:05:30+00:00",
+  "updated": "2026-12-24T05:13:44+00:00",
   "notes": "- 文件列表支持拖动表头分割线调整「文件」「尺寸」「原始」「压缩后」「节省」「状态」列宽，比例会记住\n- 设置里可以重置文件列表视图，恢复默认列宽比例和大小",
   "packages": [
     {
@@ -32,21 +32,21 @@
       "platform": "windows",
       "arch": "x64",
       "kind": "installer",
-      "version": "2.0.2",
-      "file": "PicPress_2.0.2_x64-setup.exe",
-      "size": 7192925,
-      "sha256": "21663be3546414e0ea31cedc82f6fd52c503f53e4e020afc726766ddc73a5d4c",
-      "url": "https://github.com/obaby/picpress/releases/download/v2.0.2/PicPress_2.0.2_x64-setup.exe"
+      "version": "2.0.3",
+      "file": "PicPress_2.0.3_x64-setup.exe",
+      "size": 7195003,
+      "sha256": "b621b6d6207227dbba40d5221abcb1279412720dd0b36a5ada87a38c5267ccd0",
+      "url": "https://github.com/obaby/picpress/releases/download/v2.0.3/PicPress_2.0.3_x64-setup.exe"
     },
     {
       "platform": "windows",
       "arch": "x64",
       "kind": "portable",
-      "version": "2.0.2",
-      "file": "PicPress_2.0.2_x64-portable.exe",
+      "version": "2.0.3",
+      "file": "PicPress_2.0.3_x64-portable.exe",
       "size": 24526336,
-      "sha256": "ff7d5d41f180f353963d57543e3b9a3e7074394c548c638d92c5c55d06438ee9",
-      "url": "https://github.com/obaby/picpress/releases/download/v2.0.2/PicPress_2.0.2_x64-portable.exe"
+      "sha256": "137db78957786516ee6c147634bf3fac27dc22216a5c47e5888b85869085629e",
+      "url": "https://github.com/obaby/picpress/releases/download/v2.0.3/PicPress_2.0.3_x64-portable.exe"
     },
     {
       "platform": "linux",
