@@ -5,7 +5,7 @@
   "repository": "obaby/picpress",
   "tag": "v2.0.3",
   "release_url": "https://github.com/obaby/picpress/releases/tag/v2.0.3",
-  "updated": "2026-12-24T05:13:44+00:00",
+  "updated": "2026-12-24T05:31:04+00:00",
   "notes": "- 文件列表支持拖动表头分割线调整「文件」「尺寸」「原始」「压缩后」「节省」「状态」列宽，比例会记住\n- 设置里可以重置文件列表视图，恢复默认列宽比例和大小",
   "packages": [
     {
@@ -52,21 +52,21 @@
       "platform": "linux",
       "arch": "x64",
       "kind": "installer",
-      "version": "2.0.2",
-      "file": "PicPress_2.0.2_amd64.deb",
-      "size": 11559108,
-      "sha256": "bbdc455dd65d81a0d7fd1bb2f2caff3e2c132e7ff49e0379c8068ed92156af91",
-      "url": "https://github.com/obaby/picpress/releases/download/v2.0.2/PicPress_2.0.2_amd64.deb"
+      "version": "2.0.3",
+      "file": "PicPress_2.0.3_amd64.deb",
+      "size": 11560630,
+      "sha256": "3c4efecc3dee1f342291f09f97e0960a8410803ce56a3f693b845b35769147c4",
+      "url": "https://github.com/obaby/picpress/releases/download/v2.0.3/PicPress_2.0.3_amd64.deb"
     },
     {
       "platform": "linux",
       "arch": "x64",
       "kind": "portable",
-      "version": "2.0.2",
-      "file": "PicPress_2.0.2_amd64.AppImage",
+      "version": "2.0.3",
+      "file": "PicPress_2.0.3_amd64.AppImage",
       "size": 91363832,
-      "sha256": "13c8880bed965c812deff246e0f457c6baf38ede8d13d9e76478fb24d2697db0",
-      "url": "https://github.com/obaby/picpress/releases/download/v2.0.2/PicPress_2.0.2_amd64.AppImage"
+      "sha256": "391daedb424697fdf4192cb45f873bf19c08937dd028f4b7c64e404436d9e790",
+      "url": "https://github.com/obaby/picpress/releases/download/v2.0.3/PicPress_2.0.3_amd64.AppImage"
     }
   ]
 }
