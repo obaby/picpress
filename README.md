@@ -30,20 +30,21 @@ PicPress 轻压是跨平台图片压缩工具，英文名 PicPress。图片只�
 | Windows | 文件名以 `-setup.exe` 结尾 | `-portable.exe`，免安装直接运行 | `picpress-cli-…-windows-….exe` |
 | Linux | `.deb` | `.AppImage`，加可执行权限后运行 | `picpress-cli-…-linux-…`，`chmod +x` 后运行 |
 
-当前登记的最新版本是 2.0.2。
+当前登记的最新版本是 2.0.3。
 
 ## 更新说明
 
-以下说明对应 2.0.2。
+以下说明对应 2.0.3。
 
-- 检查更新弹窗新增「忽略此版本」：忽略后自动检查不再提示这个版本，仍可手动检查更新
+- 文件列表支持拖动表头分割线调整「文件」「尺寸」「原始」「压缩后」「节省」「状态」列宽，比例会记住
+- 设置里可以重置文件列表视图，恢复默认列宽比例和大小
 
 ## 当前文件
 
 | 类型 | 架构 | 版本 | 大小 | 下载 |
 | --- | --- | --- | --- | --- |
-| 安装包 | arm64 | 2.0.2 | 8.7 MB | [PicPress_2.0.2_aarch64.dmg](https://github.com/obaby/picpress/releases/download/v2.0.2/PicPress_2.0.2_aarch64.dmg) |
-| 绿色版 | arm64 | 2.0.2 | 8.6 MB | [PicPress-2.0.2-arm64.zip](https://github.com/obaby/picpress/releases/download/v2.0.2/PicPress-2.0.2-arm64.zip) |
+| 安装包 | arm64 | 2.0.3 | 8.7 MB | [PicPress_2.0.3_aarch64.dmg](https://github.com/obaby/picpress/releases/download/v2.0.3/PicPress_2.0.3_aarch64.dmg) |
+| 绿色版 | arm64 | 2.0.3 | 8.6 MB | [PicPress-2.0.3-arm64.zip](https://github.com/obaby/picpress/releases/download/v2.0.3/PicPress-2.0.3-arm64.zip) |
 | 安装包 | x64 | 2.0.2 | 6.9 MB | [PicPress_2.0.2_x64-setup.exe](https://github.com/obaby/picpress/releases/download/v2.0.2/PicPress_2.0.2_x64-setup.exe) |
 | 绿色版 | x64 | 2.0.2 | 23.4 MB | [PicPress_2.0.2_x64-portable.exe](https://github.com/obaby/picpress/releases/download/v2.0.2/PicPress_2.0.2_x64-portable.exe) |
 | 安装包 | x64 | 2.0.2 | 11.0 MB | [PicPress_2.0.2_amd64.deb](https://github.com/obaby/picpress/releases/download/v2.0.2/PicPress_2.0.2_amd64.deb) |
