@@ -5,7 +5,7 @@
   "repository": "obaby/picpress",
   "tag": "v2.0.5",
   "release_url": "https://github.com/obaby/picpress/releases/tag/v2.0.5",
-  "updated": "2026-12-26T08:09:34+00:00",
+  "updated": "2026-12-26T08:14:53+00:00",
   "notes": "- 「视图」菜单新增「历史记录」，用 SQLite 记录每次成功压缩的原始文件与输出文件，重启后仍可查看\n- 历史窗口列出压缩时间、缩略图、原图与压缩后文件的信息、路径和大小，支持前后对比预览以及快速定位原图 / 输出文件\n- 历史记录支持多选、全选、反选、取消选择、删除所选和清空历史；只删除记录，不会删除图片文件\n- 压缩结果支持原生拖出：文件列表行和预览窗口的「拖出」按钮可把结果拖到浏览器上传，或拖到访达、资源管理器、文件管理器复制一份，不会移走输出文件\n- 结果区新增「拖出全部结果」和「拖到这里复制到」：可把已完成的图片行拖到复制区复制到所选目录，重名自动加序号，目标目录会被记住\n- 拖拽预览提前解码并缓存，AVIF、WebP、HEIC 等格式在系统没有对应解码能力时也能正常显示缩略图\n- 升级 Tauri 到 2.13.1（@tauri-apps/api 2.13.0、CLI 2.13.1、gtk 0.19），新增 drag 2.2 实现 Windows、macOS、Linux 三端原生文件拖出",
   "packages": [
     {
@@ -32,21 +32,21 @@
       "platform": "windows",
       "arch": "x64",
       "kind": "installer",
-      "version": "2.0.3",
-      "file": "PicPress_2.0.3_x64-setup.exe",
-      "size": 7195003,
-      "sha256": "b621b6d6207227dbba40d5221abcb1279412720dd0b36a5ada87a38c5267ccd0",
-      "url": "https://github.com/obaby/picpress/releases/download/v2.0.3/PicPress_2.0.3_x64-setup.exe"
+      "version": "2.0.5",
+      "file": "PicPress_2.0.5_x64-setup.exe",
+      "size": 8231123,
+      "sha256": "283f9e15629692926c22ce26c40819228fc7a963a73027923a5fcc2dee223ef4",
+      "url": "https://github.com/obaby/picpress/releases/download/v2.0.5/PicPress_2.0.5_x64-setup.exe"
     },
     {
       "platform": "windows",
       "arch": "x64",
       "kind": "portable",
-      "version": "2.0.3",
-      "file": "PicPress_2.0.3_x64-portable.exe",
-      "size": 24526336,
-      "sha256": "137db78957786516ee6c147634bf3fac27dc22216a5c47e5888b85869085629e",
-      "url": "https://github.com/obaby/picpress/releases/download/v2.0.3/PicPress_2.0.3_x64-portable.exe"
+      "version": "2.0.5",
+      "file": "PicPress_2.0.5_x64-portable.exe",
+      "size": 27270144,
+      "sha256": "24843fffe5e4085a425c715a8b77d02e023caa94dffab7ca7b58c4af3b9d2886",
+      "url": "https://github.com/obaby/picpress/releases/download/v2.0.5/PicPress_2.0.5_x64-portable.exe"
     },
     {
       "platform": "linux",
