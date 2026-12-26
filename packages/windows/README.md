@@ -4,7 +4,7 @@
 
 | 类型 | 架构 | 版本 | 大小 | 下载 |
 | --- | --- | --- | --- | --- |
-| 安装包 | x64 | 2.0.3 | 6.9 MB | [PicPress_2.0.3_x64-setup.exe](https://github.com/obaby/picpress/releases/download/v2.0.3/PicPress_2.0.3_x64-setup.exe) |
-| 绿色版 | x64 | 2.0.3 | 23.4 MB | [PicPress_2.0.3_x64-portable.exe](https://github.com/obaby/picpress/releases/download/v2.0.3/PicPress_2.0.3_x64-portable.exe) |
+| 安装包 | x64 | 2.0.5 | 7.8 MB | [PicPress_2.0.5_x64-setup.exe](https://github.com/obaby/picpress/releases/download/v2.0.5/PicPress_2.0.5_x64-setup.exe) |
+| 绿色版 | x64 | 2.0.5 | 26.0 MB | [PicPress_2.0.5_x64-portable.exe](https://github.com/obaby/picpress/releases/download/v2.0.5/PicPress_2.0.5_x64-portable.exe) |
 
 校验值在 [latest.json](../latest.json) 的 `sha256` 字段。
