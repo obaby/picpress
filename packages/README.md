@@ -9,8 +9,8 @@
 
 | 类型 | 架构 | 版本 | 大小 | 下载 |
 | --- | --- | --- | --- | --- |
-| 安装包 | arm64 | 2.0.3 | 8.7 MB | [PicPress_2.0.3_aarch64.dmg](https://github.com/obaby/picpress/releases/download/v2.0.3/PicPress_2.0.3_aarch64.dmg) |
-| 绿色版 | arm64 | 2.0.3 | 8.6 MB | [PicPress-2.0.3-arm64.zip](https://github.com/obaby/picpress/releases/download/v2.0.3/PicPress-2.0.3-arm64.zip) |
+| 安装包 | arm64 | 2.0.5 | 9.8 MB | [PicPress_2.0.5_aarch64.dmg](https://github.com/obaby/picpress/releases/download/v2.0.5/PicPress_2.0.5_aarch64.dmg) |
+| 绿色版 | arm64 | 2.0.5 | 9.8 MB | [PicPress-2.0.5-arm64.zip](https://github.com/obaby/picpress/releases/download/v2.0.5/PicPress-2.0.5-arm64.zip) |
 | 安装包 | x64 | 2.0.3 | 6.9 MB | [PicPress_2.0.3_x64-setup.exe](https://github.com/obaby/picpress/releases/download/v2.0.3/PicPress_2.0.3_x64-setup.exe) |
 | 绿色版 | x64 | 2.0.3 | 23.4 MB | [PicPress_2.0.3_x64-portable.exe](https://github.com/obaby/picpress/releases/download/v2.0.3/PicPress_2.0.3_x64-portable.exe) |
 | 安装包 | x64 | 2.0.5 | 12.5 MB | [PicPress_2.0.5_amd64.deb](https://github.com/obaby/picpress/releases/download/v2.0.5/PicPress_2.0.5_amd64.deb) |
