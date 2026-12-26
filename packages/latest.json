@@ -5,28 +5,28 @@
   "repository": "obaby/picpress",
   "tag": "v2.0.5",
   "release_url": "https://github.com/obaby/picpress/releases/tag/v2.0.5",
-  "updated": "2026-12-26T07:55:04+00:00",
+  "updated": "2026-12-26T08:09:34+00:00",
   "notes": "- 「视图」菜单新增「历史记录」，用 SQLite 记录每次成功压缩的原始文件与输出文件，重启后仍可查看\n- 历史窗口列出压缩时间、缩略图、原图与压缩后文件的信息、路径和大小，支持前后对比预览以及快速定位原图 / 输出文件\n- 历史记录支持多选、全选、反选、取消选择、删除所选和清空历史；只删除记录，不会删除图片文件\n- 压缩结果支持原生拖出：文件列表行和预览窗口的「拖出」按钮可把结果拖到浏览器上传，或拖到访达、资源管理器、文件管理器复制一份，不会移走输出文件\n- 结果区新增「拖出全部结果」和「拖到这里复制到」：可把已完成的图片行拖到复制区复制到所选目录，重名自动加序号，目标目录会被记住\n- 拖拽预览提前解码并缓存，AVIF、WebP、HEIC 等格式在系统没有对应解码能力时也能正常显示缩略图\n- 升级 Tauri 到 2.13.1（@tauri-apps/api 2.13.0、CLI 2.13.1、gtk 0.19），新增 drag 2.2 实现 Windows、macOS、Linux 三端原生文件拖出",
   "packages": [
     {
       "platform": "macos",
       "arch": "arm64",
       "kind": "installer",
-      "version": "2.0.3",
-      "file": "PicPress_2.0.3_aarch64.dmg",
-      "size": 9092096,
-      "sha256": "5a208de4b830f4980a4495cf22aa802d1f62735b5408b47871421f8f1715be55",
-      "url": "https://github.com/obaby/picpress/releases/download/v2.0.3/PicPress_2.0.3_aarch64.dmg"
+      "version": "2.0.5",
+      "file": "PicPress_2.0.5_aarch64.dmg",
+      "size": 10302976,
+      "sha256": "3e9e6d464a898dec2e1416f0ff79477b4ae1e50741ee0e58633f33b2549358e9",
+      "url": "https://github.com/obaby/picpress/releases/download/v2.0.5/PicPress_2.0.5_aarch64.dmg"
     },
     {
       "platform": "macos",
       "arch": "arm64",
       "kind": "portable",
-      "version": "2.0.3",
-      "file": "PicPress-2.0.3-arm64.zip",
-      "size": 9030089,
-      "sha256": "1ab1437b565938786c5dfa787ea61fdb79d964e301b5928d36087fdf9558fd7d",
-      "url": "https://github.com/obaby/picpress/releases/download/v2.0.3/PicPress-2.0.3-arm64.zip"
+      "version": "2.0.5",
+      "file": "PicPress-2.0.5-arm64.zip",
+      "size": 10231203,
+      "sha256": "40867f57657df2aa1e72fbaf0caa618eaa0cf9b9a55e678630a7d4c8c2319ffa",
+      "url": "https://github.com/obaby/picpress/releases/download/v2.0.5/PicPress-2.0.5-arm64.zip"
     },
     {
       "platform": "windows",
