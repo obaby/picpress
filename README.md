@@ -30,14 +30,19 @@ PicPress 轻压是跨平台图片压缩工具，英文名 PicPress。图片只�
 | Windows | 文件名以 `-setup.exe` 结尾 | `-portable.exe`，免安装直接运行 | `picpress-cli-…-windows-….exe` |
 | Linux | `.deb` | `.AppImage`，加可执行权限后运行 | `picpress-cli-…-linux-…`，`chmod +x` 后运行 |
 
-当前登记的最新版本是 2.0.3。
+当前登记的最新版本是 2.0.5。
 
 ## 更新说明
 
-以下说明对应 2.0.3。
+以下说明对应 2.0.5。
 
-- 文件列表支持拖动表头分割线调整「文件」「尺寸」「原始」「压缩后」「节省」「状态」列宽，比例会记住
-- 设置里可以重置文件列表视图，恢复默认列宽比例和大小
+- 「视图」菜单新增「历史记录」，用 SQLite 记录每次成功压缩的原始文件与输出文件，重启后仍可查看
+- 历史窗口列出压缩时间、缩略图、原图与压缩后文件的信息、路径和大小，支持前后对比预览以及快速定位原图 / 输出文件
+- 历史记录支持多选、全选、反选、取消选择、删除所选和清空历史；只删除记录，不会删除图片文件
+- 压缩结果支持原生拖出：文件列表行和预览窗口的「拖出」按钮可把结果拖到浏览器上传，或拖到访达、资源管理器、文件管理器复制一份，不会移走输出文件
+- 结果区新增「拖出全部结果」和「拖到这里复制到」：可把已完成的图片行拖到复制区复制到所选目录，重名自动加序号，目标目录会被记住
+- 拖拽预览提前解码并缓存，AVIF、WebP、HEIC 等格式在系统没有对应解码能力时也能正常显示缩略图
+- 升级 Tauri 到 2.13.1（@tauri-apps/api 2.13.0、CLI 2.13.1、gtk 0.19），新增 drag 2.2 实现 Windows、macOS、Linux 三端原生文件拖出
 
 ## 当前文件
 
@@ -47,7 +52,7 @@ PicPress 轻压是跨平台图片压缩工具，英文名 PicPress。图片只�
 | 绿色版 | arm64 | 2.0.3 | 8.6 MB | [PicPress-2.0.3-arm64.zip](https://github.com/obaby/picpress/releases/download/v2.0.3/PicPress-2.0.3-arm64.zip) |
 | 安装包 | x64 | 2.0.3 | 6.9 MB | [PicPress_2.0.3_x64-setup.exe](https://github.com/obaby/picpress/releases/download/v2.0.3/PicPress_2.0.3_x64-setup.exe) |
 | 绿色版 | x64 | 2.0.3 | 23.4 MB | [PicPress_2.0.3_x64-portable.exe](https://github.com/obaby/picpress/releases/download/v2.0.3/PicPress_2.0.3_x64-portable.exe) |
-| 安装包 | x64 | 2.0.3 | 11.0 MB | [PicPress_2.0.3_amd64.deb](https://github.com/obaby/picpress/releases/download/v2.0.3/PicPress_2.0.3_amd64.deb) |
-| 绿色版 | x64 | 2.0.3 | 87.1 MB | [PicPress_2.0.3_amd64.AppImage](https://github.com/obaby/picpress/releases/download/v2.0.3/PicPress_2.0.3_amd64.AppImage) |
+| 安装包 | x64 | 2.0.5 | 12.5 MB | [PicPress_2.0.5_amd64.deb](https://github.com/obaby/picpress/releases/download/v2.0.5/PicPress_2.0.5_amd64.deb) |
+| 绿色版 | x64 | 2.0.5 | 88.5 MB | [PicPress_2.0.5_amd64.AppImage](https://github.com/obaby/picpress/releases/download/v2.0.5/PicPress_2.0.5_amd64.AppImage) |
 
 校验值在 [latest.json](packages/latest.json) 的 `sha256` 字段。
