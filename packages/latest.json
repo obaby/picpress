@@ -1,12 +1,12 @@
 {
   "name": "PicPress 轻压",
-  "version": "2.0.3",
-  "edition_number": 203,
+  "version": "2.0.5",
+  "edition_number": 205,
   "repository": "obaby/picpress",
-  "tag": "v2.0.3",
-  "release_url": "https://github.com/obaby/picpress/releases/tag/v2.0.3",
-  "updated": "2026-12-24T05:31:04+00:00",
-  "notes": "- 文件列表支持拖动表头分割线调整「文件」「尺寸」「原始」「压缩后」「节省」「状态」列宽，比例会记住\n- 设置里可以重置文件列表视图，恢复默认列宽比例和大小",
+  "tag": "v2.0.5",
+  "release_url": "https://github.com/obaby/picpress/releases/tag/v2.0.5",
+  "updated": "2026-12-26T07:55:04+00:00",
+  "notes": "- 「视图」菜单新增「历史记录」，用 SQLite 记录每次成功压缩的原始文件与输出文件，重启后仍可查看\n- 历史窗口列出压缩时间、缩略图、原图与压缩后文件的信息、路径和大小，支持前后对比预览以及快速定位原图 / 输出文件\n- 历史记录支持多选、全选、反选、取消选择、删除所选和清空历史；只删除记录，不会删除图片文件\n- 压缩结果支持原生拖出：文件列表行和预览窗口的「拖出」按钮可把结果拖到浏览器上传，或拖到访达、资源管理器、文件管理器复制一份，不会移走输出文件\n- 结果区新增「拖出全部结果」和「拖到这里复制到」：可把已完成的图片行拖到复制区复制到所选目录，重名自动加序号，目标目录会被记住\n- 拖拽预览提前解码并缓存，AVIF、WebP、HEIC 等格式在系统没有对应解码能力时也能正常显示缩略图\n- 升级 Tauri 到 2.13.1（@tauri-apps/api 2.13.0、CLI 2.13.1、gtk 0.19），新增 drag 2.2 实现 Windows、macOS、Linux 三端原生文件拖出",
   "packages": [
     {
       "platform": "macos",
@@ -52,21 +52,21 @@
       "platform": "linux",
       "arch": "x64",
       "kind": "installer",
-      "version": "2.0.3",
-      "file": "PicPress_2.0.3_amd64.deb",
-      "size": 11560630,
-      "sha256": "3c4efecc3dee1f342291f09f97e0960a8410803ce56a3f693b845b35769147c4",
-      "url": "https://github.com/obaby/picpress/releases/download/v2.0.3/PicPress_2.0.3_amd64.deb"
+      "version": "2.0.5",
+      "file": "PicPress_2.0.5_amd64.deb",
+      "size": 13104652,
+      "sha256": "1a17179e7aeac4e4e17cfabe5f0d8251ebe6cf88602dabda0dffd64b63c60c09",
+      "url": "https://github.com/obaby/picpress/releases/download/v2.0.5/PicPress_2.0.5_amd64.deb"
     },
     {
       "platform": "linux",
       "arch": "x64",
       "kind": "portable",
-      "version": "2.0.3",
-      "file": "PicPress_2.0.3_amd64.AppImage",
-      "size": 91363832,
-      "sha256": "391daedb424697fdf4192cb45f873bf19c08937dd028f4b7c64e404436d9e790",
-      "url": "https://github.com/obaby/picpress/releases/download/v2.0.3/PicPress_2.0.3_amd64.AppImage"
+      "version": "2.0.5",
+      "file": "PicPress_2.0.5_amd64.AppImage",
+      "size": 92768760,
+      "sha256": "6708fe409ed206f75fa1a5442deffa14b378890b5542427d49b54c55272fb093",
+      "url": "https://github.com/obaby/picpress/releases/download/v2.0.5/PicPress_2.0.5_amd64.AppImage"
     }
   ]
 }
